@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Appgent help</title>
+<!--
+  Where Setup's Get help goes, on a PC and a Mac (Board 564abd622acd). It speaks for Appgent: nobody is named on it.
+  #kit&at=… says which step they're on and where Setup stopped. All of that stays after the #, so it never leaves this browser.
+  Each fold's id is one of Setup's own steps. ADDRESS is where to write to; while it's empty the page doesn't offer it.
+-->
+<style>
+  :root { --bg:#fff; --fg:#1b1b1a; --mut:#66655f; --line:#dedcd3; --accent:#5d6f33; --soft:#eef0e6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141413; --fg:#f0efe9; --mut:#a5a399; --line:#33322e; --accent:#b4c58f; --soft:#22241c; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.5 system-ui, "Segoe UI", sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:48px 24px 72px; }
+  .mark { margin:0 0 32px; font-size:20px; font-weight:700; }
+  .mark span { color:var(--accent); }
+  h1 { margin:0 0 8px; font-size:34px; line-height:1.15; letter-spacing:-0.01em; }
+  p { margin:8px 0; }
+  .soft { color:var(--mut); }
+  h2 { margin:36px 0 4px; font-size:15px; color:var(--mut); font-weight:600; }
+  details { border-top:1px solid var(--line); }
+  details:last-of-type { border-bottom:1px solid var(--line); }
+  summary { padding:14px 0; font-weight:600; cursor:pointer; }
+  details > div { padding:0 0 18px; }
+  ol, ul { margin:8px 0; padding-left:24px; }
+  li { margin:8px 0; }
+  .here { margin-top:24px; padding:16px 18px; border-radius:12px; background:var(--soft); }
+  .here p { margin:0 0 12px; overflow-wrap:anywhere; }
+  button { font:inherit; font-size:15px; font-weight:600; padding:9px 16px; border-radius:8px; border:1px solid var(--line); background:var(--bg); color:var(--fg); cursor:pointer; }
+  a { color:var(--accent); }
+  [hidden] { display:none; }
+</style>
+</head>
+<body>
+<main>
+  <p class="mark">Appgent<span>.</span></p>
+  <h1>Get help with Setup</h1>
+  <p class="soft">Find the step you're on. You can close Setup and come back to it whenever you like: it carries on from where it stopped.</p>
+
+  <section class="here" id="here" hidden>
+    <p id="at"></p>
+    <button id="copy" type="button">Copy this</button>
+  </section>
+
+  <h2>Before it starts</h2>
+  <details id="start">
+    <summary>Setup won't take my link</summary>
+    <div>
+      <ol>
+        <li>On the computer you're setting up, open what your link came in, and press the link there.</li>
+        <li>If it's on your phone, send it to yourself, so the whole link comes with it.</li>
+        <li>Press <b>Open</b> or <b>Allow</b> when your browser asks to open Appgent Setup.</li>
+      </ol>
+      <p>If Setup says the link was switched off, look for a newer one. A new link replaces the last.</p>
+    </div>
+  </details>
+  <details id="pc">
+    <summary>It says this computer can't run Appgent</summary>
+    <div>
+      <p>Appgent needs Windows 11 with an Intel or AMD chip, 8 GB of memory and 15 GB free, or a Mac with Apple silicon (M1 or newer).</p>
+      <p>If it asks you to turn on virtualisation, that's a switch in the PC's own settings. It lets Windows keep your assistant in a closed box, apart from everything else. Setup shows you where it is on your PC.</p>
+    </div>
+  </details>
+
+  <h2>Locking your disk</h2>
+  <details id="disklock">
+    <summary>Windows won't lock the disk</summary>
+    <div>
+      <p>Your assistant keeps notes about your life, so Setup doesn't put any on a disk that somebody could read by taking the PC.</p>
+      <ol>
+        <li>In Setup, press the line under the button that says the switch isn't there. It works out why, and shows you what to press.</li>
+        <li>It can take an hour or more. Leave the PC on, plugged in, with its lid open.</li>
+        <li>If Windows asks for a Microsoft account, sign in. That's where it keeps the spare key.</li>
+      </ol>
+      <p><b>The 48-digit number</b> is Windows' own spare key. It opens this PC if Windows ever asks for it, usually after a repair. You can look it up from any phone at <b>aka.ms/myrecoverykey</b>.</p>
+    </div>
+  </details>
+  <details id="filevault">
+    <summary>My Mac won't turn on FileVault</summary>
+    <div>
+      <ol>
+        <li>Open <b>System Settings</b>, then <b>Users &amp; Groups</b>. Set <b>Automatically log in as</b> to <b>Off</b>.</li>
+        <li>Open <b>Privacy &amp; Security</b>, then <b>FileVault</b>, and turn it on.</li>
+        <li>If it asks how to unlock the disk, pick a recovery key, and save it in your Passwords app. It's your way back in if you forget your password.</li>
+      </ol>
+    </div>
+  </details>
+
+  <h2>While it's working</h2>
+  <details id="linux">
+    <summary>Windows asked for permission, and I pressed No</summary>
+    <div>
+      <p>Nothing went wrong. Windows was asking to turn on Linux, which Microsoft adds to it. The closed box your assistant lives in runs on that. From in there it can't open your files, your photos or your browser.</p>
+      <ol>
+        <li>In Setup, press <b>Ask me again</b>, then <b>Yes</b>.</li>
+        <li>If it wants somebody else's password, whoever set this PC up has to type it.</li>
+        <li>If it still won't go on, install everything in <b>Settings</b>, <b>Windows Update</b>, then restart.</li>
+      </ol>
+    </div>
+  </details>
+  <details id="kit">
+    <summary>The download stops</summary>
+    <div>
+      <ol>
+        <li>Open any website, to check this computer is online.</li>
+        <li>On a work or hotel network, try your phone's hotspot instead.</li>
+        <li>Press <b>Try again</b> in Setup.</li>
+      </ol>
+      <p>If Setup says the download was damaged, it found the file wasn't as we made it, and didn't use it. Download Setup again from your link.</p>
+    </div>
+  </details>
+  <details id="cockpit">
+    <summary>Appgent stopped, or doesn't start</summary>
+    <div>
+      <ol>
+        <li>Restart the computer and sign in. Appgent starts by itself, and can take a few minutes.</li>
+        <li>Open <b>Appgent Setup</b> again. It looks at each part, and puts right what it can.</li>
+      </ol>
+    </div>
+  </details>
+
+  <h2>Signing in</h2>
+  <details id="claude-signin">
+    <summary>Claude's sign-in doesn't finish</summary>
+    <div>
+      <p>Claude is the AI your assistant thinks with. You sign in on Claude's own page, so Appgent never sees your password.</p>
+      <ol>
+        <li>In Setup, press <b>Sign in to Claude</b> again, and stay on the page until it says you're done.</li>
+        <li>Press <b>Authorize</b> when it asks about Claude Code.</li>
+        <li>You need a paid plan. Pro is enough to start with, and you pay Claude, not Appgent.</li>
+        <li>If Setup is still waiting, press <b>Open Claude's page</b> under the button, and paste the code it shows.</li>
+      </ol>
+      <p>To stop Claude learning from what you write, turn off its switch at <b>claude.ai/settings/data-privacy-controls</b>.</p>
+    </div>
+  </details>
+  <details id="tailscale">
+    <summary>My iPhone or iPad can't reach the computer</summary>
+    <div>
+      <p>Tailscale is the private line between the two. It only joins devices signed in to the same account.</p>
+      <ol>
+        <li>Open <b>Tailscale</b> on the iPhone or iPad, and check it's on.</li>
+        <li>Check both are signed in with the same account, and the same button: Google, Apple or Microsoft.</li>
+        <li>Check the computer is on and awake. Appgent only answers while it is.</li>
+        <li>On Tailscale's page, leave <b>HTTPS certificates</b> ticked and press <b>Enable</b>. Untick <b>Tailscale Funnel</b>.</li>
+      </ol>
+    </div>
+  </details>
+
+  <h2>Your backup</h2>
+  <details id="backup">
+    <summary>What the backup key is, and what if I lose it</summary>
+    <div>
+      <p>Each night your assistant's notes are locked and copied somewhere of yours: OneDrive or Documents on a PC, iCloud Drive on a Mac. The backup key opens the copy if this computer is lost or breaks.</p>
+      <ul>
+        <li>It starts with <b>CRAIG</b>. A number with 48 digits is Windows' key, not this one.</li>
+        <li>We don't have a copy. If you lose it, Appgent carries on, but nobody can open your backup.</li>
+      </ul>
+    </div>
+  </details>
+
+  <section id="write" hidden>
+    <h2>Still stuck?</h2>
+    <p>Write to <a id="address"></a>. Say which step you're on, and paste what you copied above if there was anything. Never include a key, a password or your link.</p>
+  </section>
+</main>
+<script>
+  "use strict";
+  const ADDRESS = "appgent.help@outlook.com";
+  // Setup's other steps, and the fold that answers for each.
+  const SAME = { phone: "tailscale", share: "cockpit", serve: "tailscale", box: "kit", brain: "cockpit", claude: "kit", mac: "pc", update: "kit", git: "kit", hub: "kit", owner: "cockpit" };
+  const parts = location.hash.slice(1).split("&");
+  const step = SAME[parts[0]] || parts[0];
+  const fold = /^[a-z-]+$/.test(step) && document.getElementById(step);
+  if (fold && fold.tagName === "DETAILS") { fold.open = true; fold.scrollIntoView({ block: "center" }); }
+  let at = "";
+  try { at = decodeURIComponent((parts.find((p) => p.startsWith("at=")) || "").slice(3)).slice(0, 400); } catch { /* a cut-off link says nothing */ }
+  if (at) {
+    document.getElementById("at").textContent = at;
+    document.getElementById("here").hidden = false;
+    document.getElementById("copy").addEventListener("click", async (e) => {
+      try { await navigator.clipboard.writeText(at); e.target.textContent = "Copied"; } catch { getSelection().selectAllChildren(document.getElementById("at")); }
+    });
+  }
+  if (ADDRESS) {
+    const a = document.getElementById("address");
+    a.textContent = ADDRESS;
+    a.href = "mailto:" + ADDRESS;
+    document.getElementById("write").hidden = false;
+  }
+</script>
+</body>
+</html>
