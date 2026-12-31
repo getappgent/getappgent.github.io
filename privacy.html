@@ -8,7 +8,8 @@
   Appgent's public privacy policy (Board ab2894bca408), the second page Google asks for before a
   personal sign-in app can leave Testing. Keep it true to what reach/ does: read-only Gmail and
   Calendar scopes (reach/config.py), the sign-in kept in a private file on the Mac, a switch per
-  source on What it knows. Published by publish_github.sh pages. Nothing here names anyone.
+  source on What it knows. BT and iCloud email is walls/their_mail.py and friend/linux/mail-door, on a PC only
+  (Board 5ce41b611ec8). Published by publish_github.sh pages. Nothing here names anyone.
 -->
 <style>
   :root { --ink:#111; --soft:#6b6b70; --line:#e6e6ea; --bg:#fff; --blue:#0a84ff; }
@@ -35,20 +36,26 @@
   <h2>What Appgent reads from Google</h2>
   <p>Only if you sign in with Google and allow it: your Gmail messages and your Google Calendar events. Appgent asks for read-only access to each, so it can't send mail, delete anything or change your calendar.</p>
 
+  <h2>What Appgent reads from BT or iCloud email</h2>
+  <p>Only if you connect it, and only on a Windows PC for now. Your assistant can find and open your emails, and save what's attached. It can't send, move or delete any. The other apps you make start with your email off, and each has its own switch.</p>
+
   <h2>What it does with it</h2>
   <p>Your assistant uses it to help you: what's on today, what's waiting for a reply, birthdays and other dates, and answers to what you ask it. It isn't used for anything else.</p>
 
   <h2>Where it goes</h2>
   <p>Appgent reads your mail and calendar straight from Google to your own computer. On a Mac, Google's permission for Appgent is kept in a file only your Mac account can open.</p>
-  <p>On a Windows PC, that file is on the PC, and so is any password you type on one of Appgent's cards. They're shut to other people, but not to programs you run there yourself: a harmful one could read them. Only install programs you trust on that PC. Appgent keeps no website logins.</p>
-  <p>When your assistant answers you, the parts it needs go to the AI service it runs on, Anthropic's Claude, to write the answer, under Anthropic's own privacy terms.</p>
+  <p>BT and iCloud email comes straight from BT or Apple to your PC. To read it, Appgent keeps your email's password there, in a file locked to your Windows account. For iCloud that's a password Apple makes just for Appgent. For BT it's your own. A harmful program you run on that PC could still unlock it, and then read your email or send some as you.</p>
+  <p>On a Windows PC, Google's permission is kept on the PC, and so is any password you type on one of Appgent's cards. They're shut to other people, but not to programs you run there yourself: a harmful one could read them. Only install programs you trust on that PC. Appgent keeps no website logins.</p>
+  <p>When your assistant answers you, the parts it needs, such as the emails it finds and opens, go to the AI service it runs on, Anthropic's Claude, to write the answer, under Anthropic's own privacy terms.</p>
   <p>None of it goes to the people who make Appgent. Appgent never sells it, never uses it for ads, and never shares it with anyone else.</p>
 
   <h2>If you write to us</h2>
   <p>appgent.help@outlook.com is an Outlook mailbox. We get your email address and what you wrote, and use them only to answer you. Ask and we'll delete them.</p>
 
   <h2>Turning it off</h2>
-  <p>Switch Gmail or Calendar off on the What it knows page in the app and Appgent stops reading it. To remove Appgent's access completely, go to <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> and remove Appgent. What Appgent has saved is on your computer and in its nightly backup, and you can delete both.</p>
+  <p>Switch Gmail or Calendar off on the What it knows page in the app and Appgent stops reading it. To remove Appgent's access completely, go to <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> and remove Appgent.</p>
+  <p>For BT or iCloud email, press Start on the PC, type Appgent, and choose your email there. You can turn it off, or press "Take my email off Appgent", which deletes the password too. What it already told you stays in your chats and notes, and attachments it saved stay on the PC until you take Appgent off it.</p>
+  <p>What Appgent has saved is on your computer. Each night it makes a locked copy of that. On a PC the copy goes in your OneDrive, or in Documents if you don't have one. On a Mac it goes in your iCloud Drive. Only your backup key opens it. The copies stay when you take Appgent off, and so does anything it put in your own folders. You can delete both.</p>
 
   <h2>Google's rules</h2>
   <p>Appgent's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
